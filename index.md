@@ -11,13 +11,13 @@ I can be best reached through my email or my LinkedIn.
 
 I'm a second year Computer Science PhD Student at Indiana University being advised by [Dr. Jiangpeng He](http://jiangpenghe.github.io/)
 
-I obtained my undergraduate degree from IU as well and was very fortunate to be advised by 
+I also did my undergrad at IU, where I was very fortunate to be advised by 
 [Dr. Filippo Menczer ](https://cnets.indiana.edu/fil) at 
 [Observatory On Social Media at Indiana Univeristy(OSoMe@IU)](https://osome.iu.edu/). 
 Previously I've also worked with [Dr. David Crandall](https://homes.luddy.indiana.edu/djcran/) 
 at the [IU Computer Vision Lab](http://vision.soic.indiana.edu/).
 
-I’m interested in a pretty wide range of problems across <strong>AI</strong> and <strong>social computing</strong>. I am currently working on some cool problems in <strong>continual learning for pretrained vision models</strong>. Before that, I’ve worked on <strong>detecting deepfakes on Twitter/X</strong>, <strong>toxicity around politics on Twitter/X</strong>, and using <strong>vision-language models</strong> to detect <strong>AI-generated images</strong>, and lately I’ve also been getting interested in the realm of <strong>science of science</strong>. In general, I’m drawn to questions about how models change over time, how people interact with AI systems, and how we can study both rigorously.
+I care about problems across <strong>AI</strong> and <strong>social media</strong>, because I think they're the two technologies with the biggest impact on people's lives right now. These days, I'm working on problems in <strong>continual learning for vision models</strong> and <strong>audio-visual long video understanding</strong>. Before that, I’ve worked on <strong>detecting deepfakes on Twitter/X</strong>, <strong>toxicity around politics on Twitter/X</strong>, and using <strong>vision-language models</strong> to detect <strong>AI-generated images</strong>. In general, I’m drawn to questions about how models learn and remember over time, how people interact with AI systems, and how we can study both rigorously.
 
 {% include publications.html %}
 
